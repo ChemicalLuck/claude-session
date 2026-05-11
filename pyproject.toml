@@ -1,0 +1,14 @@
+[project]
+name = "claude-session"
+version = "0.1.0"
+description = "Open git worktrees as tmux windows"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+claude-session = "claude_session:main"
+
+[build-system]
+requires = ["uv_build>=0.1"]
+build-backend = "uv_build"
