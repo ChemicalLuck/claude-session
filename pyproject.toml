@@ -12,3 +12,13 @@ claude-session = "claude_session:main"
 [build-system]
 requires = ["uv_build>=0.1"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-cov>=5"]
+
+[tool.pytest.ini_options]
+addopts = "--cov=claude_session --cov-report=term-missing --cov-fail-under=100"
+testpaths = ["tests"]
+
+[tool.coverage.run]
+source = ["claude_session"]
