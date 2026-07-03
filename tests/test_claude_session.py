@@ -313,7 +313,7 @@ class TestTmuxClient:
         assert call(["tmux", "split-window", "-v", "-t", "main:0", "-c", wt], check=True) in calls
         assert call(["tmux", "select-layout", "-t", "main:0", "main-vertical"], check=True) in calls
         assert call(["tmux", "resize-pane", "-t", "main:0.0", "-x", "50%"], check=True) in calls
-        assert call(["tmux", "resize-pane", "-t", "main:0.1", "-p", "50"], check=True) in calls
+        assert call(["tmux", "resize-pane", "-t", "main:0.1", "-y", "50%"], check=True) in calls
         assert call(["tmux", "select-pane", "-t", "main:0.0"], check=True) in calls
 
     def test_attach_session(self):

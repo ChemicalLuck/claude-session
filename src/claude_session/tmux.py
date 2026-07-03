@@ -114,7 +114,7 @@ class TmuxClient:
             ["tmux", "split-window", "-v", "-t", win, "-c", wt],
             ["tmux", "select-layout", "-t", win, "main-vertical"],
             ["tmux", "resize-pane", "-t", window.pane_target(_PANE_EDITOR), "-x", "50%"],
-            ["tmux", "resize-pane", "-t", window.pane_target(_PANE_CLAUDE), "-p", "50"],
+            ["tmux", "resize-pane", "-t", window.pane_target(_PANE_CLAUDE), "-y", "50%"],
             ["tmux", "select-pane", "-t", window.pane_target(_PANE_EDITOR)],
         ]
         for cmd in commands:
